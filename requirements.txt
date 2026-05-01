@@ -1,0 +1,4 @@
+# Personal Finance Tracker Requirements
+
+# No external dependencies required
+
